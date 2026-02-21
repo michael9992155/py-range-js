@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    // Project structure
+    "rootDir": "src",
+    "outDir": "dist",
+
+    // Environment / module settings
+    "module": "ESNext",          // Use modern module syntax
+    "target": "ES2020",          // Modern JS output, compatible with Node 14+
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // TypeScript outputs
+    "declaration": true,         // Generate .d.ts files
+    "declarationMap": true,      // Map for declarations
+    "sourceMap": true,           // JS source maps
+
+    // Strict checks
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Library settings
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true
+  },
+  "include": ["src"]
+}

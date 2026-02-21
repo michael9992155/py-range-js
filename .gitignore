@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+
+# Build output 
+dist/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
